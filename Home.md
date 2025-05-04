@@ -37,12 +37,6 @@ Iga sprint lõppeb demo ja kasutajalt tagasiside kogumisega.
 
 ---
 
-### **Lisa skeem või joonis**
-
-![Scrum Diagram](https://github.com/user-attachments/assets/22f31ff4-7164-43e5-8776-b278e47e1a13)
-
----
-
 ### **Eelised**
 
 - **Struktuur ja läbipaistvus**  
