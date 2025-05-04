@@ -114,12 +114,6 @@ Each sprint ends with a demo and user feedback collection.
 
 ---
 
-### **Add Diagram or Visual**
-
-![Scrum Diagram](https://github.com/user-attachments/assets/22f31ff4-7164-43e5-8776-b278e47e1a13)
-
----
-
 ### **Advantages**
 
 - **Structure and Transparency**  
